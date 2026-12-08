@@ -66,4 +66,18 @@
     </image:image>
   </url>
 
+    <url>
+    <loc>https://encodedemotion.org/article56.html</loc>
+    <image:image>
+      <image:loc>https://encodedemotion.org/images/56.jpg</image:loc>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://encodedemotion.org/article58.html</loc>
+    <image:image>
+      <image:loc>https://encodedemotion.org/images/58.jpg</image:loc>
+    </image:image>
+  </url>
+  
 </urlset>
